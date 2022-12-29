@@ -2,7 +2,7 @@ Hello! 👋
 
 This wiki will be used (for the first time) for my note-taking purposes.
 
-I think this would help me retain any (if not all) information I've learned from this course.
+I think this would help me retain any (if not, all) information I've learned from this course.
 
 As I mentioned in the README, my goal is to re-familiarize myself with JavaScript as a prerequisite for VueJS.
 
