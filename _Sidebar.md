@@ -1,2 +1,2 @@
 - [Welcome](https://github.com/alyssabenipayo/modern-js-basics/wiki/%5BWelcome%5D-Modern-JavaScript-Basics)
-- [Let and Const]([[Review] Let and Const](https://github.com/alyssabenipayo/modern-js-basics/wiki/%5BReview%5D-Let-and-Const))
+- [Let and Const](https://github.com/alyssabenipayo/modern-js-basics/wiki/%5BReview%5D-Let-and-Const)
