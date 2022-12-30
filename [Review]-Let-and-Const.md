@@ -49,7 +49,7 @@ function init () {
 ```
 ![Screen Shot 2022-12-29 at 2 54 55 PM](https://user-images.githubusercontent.com/38295612/210022743-da549d09-b9ac-4a07-b12d-e2eff16cad1b.png)
 
-The reason is that it is limited to this block of code of the previously mentioned code and it's not accessible outside of it:
+The reason is that it is limited to this block of code and it's not accessible outside of it:
 ```
 function init () {
     if (true) {
