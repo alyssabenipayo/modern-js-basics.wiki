@@ -1,3 +1,4 @@
 - [Home](https://github.com/alyssabenipayo/modern-js-basics/wiki)
 - [Let and Const](https://github.com/alyssabenipayo/modern-js-basics/wiki/%5BReview%5D-Let-and-Const)
 - [Maps and Sets](https://github.com/alyssabenipayo/modern-js-basics/wiki/%5BReview%5D-Maps-and-Sets)
+- [Modules](https://github.com/alyssabenipayo/modern-js-basics/wiki/%5BReview%5D-Modules)
